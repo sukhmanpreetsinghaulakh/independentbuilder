@@ -1,12 +1,25 @@
 import type { Metadata } from 'next';
 import './globals.css';
 
+const siteDescription =
+  'Sukhman Aulakh is an independent digital builder creating practical websites, custom tools and thoughtful digital solutions for real-world problems.';
+
 export const metadata: Metadata = {
-  title: 'Your Name — Independent Digital Builder',
-  description: 'I turn real-world problems into simple, working digital solutions. Websites, useful tools and thoughtful digital experiences.',
-  openGraph: { title: 'Your Name — Independent Digital Builder', description: 'Building useful things for real-world problems.', type: 'website' },
+  title: 'Sukhman Aulakh — Independent Digital Builder',
+  description: siteDescription,
+  openGraph: {
+    title: 'Sukhman Aulakh — Independent Digital Builder',
+    description: 'Building useful digital solutions for real-world problems.',
+    type: 'website',
+  },
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body>{children}</body></html>;
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
 }
